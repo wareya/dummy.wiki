@@ -8,6 +8,7 @@ Please add anything that you know that we know. Note that this page isn't for do
 
 * Pretty much all game logic is opaque
 * That goes for actor behaviors, physics, etc
+* Easiest way out is to use an interpreter for non-"engine" code, but comes with its own host of problems
 
 # Engine
 
