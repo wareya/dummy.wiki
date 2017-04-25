@@ -53,7 +53,7 @@ The Zelda 64 engine is a child of Mario 64's engine. However, the two engines di
 
 # Summary
 
-Our understanding of the Zelda 64 engine is good enough to modify the game and make tools that work with its data, but not good enough to reimplement the engine. In order to reimplement the engine, we first need to completely document our understanding of everything that doesn't qualify as game logic. We're not there yet, and nobody's doing the work.
+Our understanding of the Zelda 64 engine is good enough to modify the game and make tools that work with its data, but not good enough to reimplement the engine. In order to reimplement the engine, we first need to completely document our understanding of everything that doesn't qualify as game logic. We're not there yet, and nobody's doing the work. Even then, we'd need to start reimplementing game logic, which there's so much of that it's not even funny.
 
 # External sources
 
