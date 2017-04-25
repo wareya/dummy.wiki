@@ -51,6 +51,10 @@ The Zelda 64 engine is a child of Mario 64's engine. However, the two engines di
 * Link: Wealth of data structure information, poor behavioral documentation
 * Arrows: On the verge of being well-understood
 
+# Summary
+
+Our understanding of the Zelda 64 engine is good enough to modify the game and make tools that work with its data, but not good enough to reimplement the engine. In order to reimplement the engine, we first need to completely document our understanding of everything that doesn't qualify as game logic. We're not there yet, and nobody's doing the work.
+
 # External sources
 
 Please copy documentation from external sources. If the source is an original source, credit them.
@@ -60,4 +64,3 @@ Please copy documentation from external sources. If the source is an original so
 * http://cloudmodding.com/zelda/oot
 * http://en64.shoutwiki.com/wiki/Zelda:_Ocarina_of_Time
 * http://wareya.moe/peanutbutter.html
-* 
