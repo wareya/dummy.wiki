@@ -1,1 +1,1 @@
-Welcome to the dummy wiki!
+[Plausibility Checklist](https://github.com/wareya/dummy/wiki/OpenZ64-Plausibility-Project)
