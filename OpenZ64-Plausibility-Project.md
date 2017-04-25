@@ -33,7 +33,7 @@ Please add anything that you know that we know. Note that this page isn't for do
 * Audio engine is literally an entire audio microcode
 * Luckily emulators already HLE it and we can do the same thing
 * We know where sound effect data is, and we _technically_ know how to access it, but it's not documented in a useful way
-* A fixed number of audio samples are generated per vertical interrupt, this value is hardcoded in the core game engine
+* A fixed number of audio samples are generated per vertical interrupt, in other words the audio system isn't truly asynchronous
 
 # Some specific actors
 
