@@ -19,7 +19,7 @@ Please add anything that you know that we know. Note that this page isn't for do
 
 # Levels
 
-* Level format well understood
+* Level format well understood, but needs a lot of work
 * Models are display lists, well understood but imperfect
 
 # Music
