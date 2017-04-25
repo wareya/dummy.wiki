@@ -1,5 +1,7 @@
 Keeping track of how much we know.
 
+You can contribute with just a github account.
+
 Please add anything that you know that we know. Note that this page isn't for documenting individual systems, only listing systems and how well we understand them. Make secondary pages to document specific systems.
 
 # Game logic
