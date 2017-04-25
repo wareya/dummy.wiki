@@ -21,7 +21,7 @@ Please add anything that you know that we know. Note that this page isn't for do
 # Levels
 
 * Level format well understood, but needs a lot of work, especially MM
-* Models are display lists, well understood but imperfect and hard to adapt to modern OpenGL
+* Models are microcode display lists, well understood but imperfect and hard to adapt to modern OpenGL
 
 # Music
 
