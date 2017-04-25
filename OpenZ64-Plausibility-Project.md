@@ -1,4 +1,4 @@
-Keeping track of how much we know.
+We **do not** know enough about the Zelda64 engine right now to make an open source replacement of it. This page is meant to keep track of how much we definitely do or don't know. A hypothetical OpenZ64 project would need to implement every system in the entire game. 
 
 You can contribute with just a github account.
 
