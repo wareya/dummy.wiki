@@ -15,7 +15,7 @@ Please add anything that you know that we know. Note that this page isn't for do
 * No comprehensive documentation of functions available to actors/entities, most research went into stuff like damage tables
 * Data structure documentation only available for a limited number of entities
 * Global state poorly documented
-* File table understood 100% but you need to use an interpreter to access it "correctly"
+* File table understood 100% but you need to use an interpreter to access it "correctly", otherwise you need to use heuristics to find it
 
 # Levels
 
