@@ -16,7 +16,7 @@ The Zelda 64 engine is a child of Mario 64's engine. However, the two engines di
 
 # Game logic
 
-* Pretty much all game logic is opaque
+* Pretty much all game logic is opaque machine code, not scripted.
 * That goes for actor behaviors, physics, etc
 * Easiest way out is to use an interpreter for non-"engine" code, but comes with its own host of problems
 
