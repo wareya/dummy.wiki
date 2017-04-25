@@ -4,6 +4,16 @@ You can contribute with just a github account.
 
 Please add anything that you know that we know. Note that this page isn't for documenting individual systems, only listing systems and how well we understand them. Make secondary pages to document specific systems.
 
+# Games using this architecture
+
+* Ocarina of Time
+* Majora's Mask
+* Animal Crossing
+
+Majora's Mask is essentially OoT with some fixes, particularly in the level format. Animal Crossing is more like a second iteration of the engine architecture as a whole.
+
+The Zelda 64 engine is a child of Mario 64's engine. However, the two engines differ very dramatically, and knowledge from Mario 64 can only be used as "How does Zelda 64 handle this?" because literally everything is done differently.
+
 # Game logic
 
 * Pretty much all game logic is opaque
