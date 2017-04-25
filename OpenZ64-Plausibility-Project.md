@@ -13,6 +13,7 @@ Please add anything that you know that we know. Note that this page isn't for do
 * No comprehensive documentation of functions available to actors/entities, most research went into stuff like damage tables
 * Data structure documentation only available for a limited number of entities
 * Global state poorly documented
+* File table understood 100% but you need to use an interpreter to access it "correctly"
 
 # Levels
 
@@ -29,3 +30,14 @@ Please add anything that you know that we know. Note that this page isn't for do
 * Shop keepers: Item/price list under-documented but the knowledge is out there
 * Link: Wealth of data structure information, poor behavioral documentation
 * Arrows: On the verge of being well-understood
+
+# External sources
+
+Please copy documentation from external sources. If the source is an original source, credit them.
+
+* http://wiki.spinout182.com/w/Main_Page
+* http://wiki.cloudmodding.com/oot/Main_Page
+* http://cloudmodding.com/zelda/oot
+* http://en64.shoutwiki.com/wiki/Zelda:_Ocarina_of_Time
+* http://wareya.moe/peanutbutter.html
+* 
