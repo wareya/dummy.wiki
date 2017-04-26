@@ -1,6 +1,6 @@
 We **_do not_** know enough about the Zelda64 engine right now to make an open source replacement of it. This page is meant to keep track of how much we definitely do or don't know. A hypothetical OpenZ64 project would need to implement every system in the entire game. 
 
-You can contribute with just a github account.
+**Edit this page at will.** All you need is a github account.
 
 Please add anything that you know that we know. Note that this page isn't for documenting individual systems, only listing systems and how well we understand them. Make secondary pages to document specific systems.
 
