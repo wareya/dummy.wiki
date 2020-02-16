@@ -1,5 +1,7 @@
 Good news! There's an OoT decompilation project! This means that an OpenZ64 actually has a plausible future now! https://github.com/n64decomp/oot
 
+A decompilation project is not a useful basis of *source code* for an OpenZ64 project, but it *does* give a way to properly investigate the behavior of individual bits of game logic.
+
 The rest of this page is based on oldschool romhacking knowledge, not decompilation knowledge, and is also significantly outdated. Consider it a historical artifact.
 
 # Games using this architecture
