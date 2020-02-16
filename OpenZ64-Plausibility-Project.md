@@ -1,8 +1,6 @@
-We **_do not_** know enough about the Zelda64 engine right now to make an open source replacement of it. This page is meant to keep track of how much we definitely do or don't know. A hypothetical OpenZ64 project would need to implement every system in the entire game. 
+Good news! There's an OoT decompilation project! This means that an OpenZ64 actually has a plausible future now! https://github.com/n64decomp/oot
 
-**_I want people to edit this page!_** All you need is a github account.
-
-Please add anything that you know that we know. Note that this page isn't for documenting individual systems, only listing systems and how well we understand them. Make secondary pages to document specific systems.
+The rest of this page is based on oldschool romhacking knowledge, not decompilation knowledge, and is also significantly outdated. Consider it a historical artifact.
 
 # Games using this architecture
 
@@ -14,7 +12,7 @@ Majora's Mask is essentially OoT with some fixes, particularly in the level form
 
 This page focuses on Ocarina of Time and Majora's Mask, because Animal Crossing is significantly different.
 
-The Zelda 64 engine is a child of Mario 64's engine. However, the two engines differ very dramatically, and knowledge from Mario 64 can only be used as "How does Zelda 64 handle this?" because literally everything is done differently.
+The Zelda 64 engine is a child of Mario 64's engine. However, the two engines differ very dramatically, and knowledge from Mario 64 can only be used as a starting point for questions like "How does Zelda 64 handle this?" because virtually everything is done differently.
 
 # Game logic
 
